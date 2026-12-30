@@ -17,7 +17,7 @@
 </p>
 <p>
   <a href="https://quantora-qwompv3wxfmpwsrtxq4yjf.streamlit.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/Live_Demo-Quantora-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
   </a>
 </p>
 
