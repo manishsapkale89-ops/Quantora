@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Matplotlib-Seaborn-11557C?style=for-the-badge" alt="Matplotlib and Seaborn" />
 </p>
 <p>
-  <a href="[https://YOUR-APP-NAME.streamlit.app](https://quantora-qwompv3wxfmpwsrtxq4yjf.streamlit.app/)">
+  <a href="https://quantora-qwompv3wxfmpwsrtxq4yjf.streamlit.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
   </a>
 </p>
