@@ -1,8 +1,33 @@
-# Quantora — Data-Driven Social Engagement
+<div align="center">
 
-An end-to-end, modular social media analytics platform that extracts live YouTube video metadata and comments, stores them in **TiDB Cloud (MySQL-compatible)**, runs **NLP sentiment & relatability analysis**, computes **Viral Coefficients**, fits a **Scikit-learn** regression model, compares videos with **A/B analysis**, tracks **keyword & virality trends**, and serves everything through a **one-click Streamlit dashboard**.
+# Quantora
+### Data-Driven Social Engagement & Relatability Analytics
 
-> **Live App:** `https://quantora-qwompv3wxfmpwsrtxq4yjf.streamlit.app/` 
+<p>
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.13" />
+  <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit Dashboard" />
+  <img src="https://img.shields.io/badge/MySQL-TiDB_Cloud-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL TiDB Cloud" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-Linear_ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/YouTube_Data_API-v3-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Data API v3" />
+  <img src="https://img.shields.io/badge/Pandas-NumPy-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas and NumPy" />
+  <img src="https://img.shields.io/badge/TextBlob-NLP-2563EB?style=for-the-badge" alt="TextBlob NLP" />
+  <img src="https://img.shields.io/badge/Matplotlib-Seaborn-11557C?style=for-the-badge" alt="Matplotlib and Seaborn" />
+</p>
+<p>
+  <a href="https://YOUR-APP-NAME.streamlit.app">
+    <img src="https://img.shields.io/badge/Live_Demo-Streamlit_Cloud-10B981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" />
+  </a>
+</p>
+
+<!-- Paste your dragged screenshot link right below this line -->
+<img width="1919" height="973" alt="Screenshot_107" src="https://github.com/user-attachments/assets/419bf59f-5a9f-4e7a-bdc7-d7e456d79555" />
+
+
+<p><strong>YouTube Engagement Analytics</strong> · NLP Sentiment &amp; Relatability Tagging · Viral Coefficient &amp; ML Modeling · Live Streamlit Cloud</p>
+
+</div>
 
 ---
 
